@@ -2,7 +2,7 @@
 
 Họ tên: Đặng Văn Luyện
 Mã sinh viên:
-Lớp:
+Lớp:Cntt4
 Repository: https://github.com/LuyenVPN/K24-CNTT4_DevOps_DanhGiaNangLuc
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
