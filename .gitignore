@@ -8,3 +8,7 @@ build/
 .vscode/
 .DS_Store
 *.log
+.evn.local
+.evn
+.env.*
+!.env.example
